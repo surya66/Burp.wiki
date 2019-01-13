@@ -10,3 +10,12 @@ Role Based Access Controls (RBAC)
     
 Scheduler
 
+
+CI Integration : 
+
+    There are out-of-box plugins for Jenkins and TeamCity or Generic CI driver
+    
+    Break builds based on Severity
+
+
+
