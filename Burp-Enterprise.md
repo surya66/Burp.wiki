@@ -23,6 +23,10 @@ Role Based Access Controls (RBAC)
    
    Control who can access folders
 
+   Make sure one team cannot see scans belong to other team. Use Burp Groups
+   Control user Access with Roles. Create Admin role, Scan + Results roles etc..
+
+ 
 Scans:
 
 Scan Configurations : 
