@@ -58,6 +58,8 @@ CI Integration :
 JIRA Integration
 
 
-
+Product Updates: 
+   Disable automatic update, update at specific times to minimize down time.
+    
 
 
