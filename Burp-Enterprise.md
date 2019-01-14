@@ -1,3 +1,18 @@
+Links: 
+
+https://portswigger.net/burp/documentation/enterprise
+
+
+http://teamsites-west.mercer.com/sites/ASG/AMS/OS%20Software%20Securiy%20Group/Forms/AllItems.aspx
+
+Configuring details of your Org. Websites
+Scheduling scans and viewing Results
+Use Agents
+Give Access to Team with Role Based Access Controls
+Integrate Scanning with CI/CD tools
+
+
+
 Organizing Scans:
    
    Organization structure : create folders as organization names
