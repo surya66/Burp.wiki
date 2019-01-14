@@ -42,6 +42,9 @@ Define Blackout periods while creating scans
 Agents: 
       Best practices: Keep Agents closer to the Websites due to the heavy traffic between Agent and Website during the scan.
 
+To DO : What is the recommended Agent count per Agent? 
+
+
 CI Integration : 
 
     There are out-of-box plugins for Jenkins and TeamCity or Generic CI driver
