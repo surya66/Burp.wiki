@@ -39,7 +39,8 @@ Scheduler
 Define Blackout periods while creating scans
 
 
-
+Agents: 
+      Best practices: Keep Agents closer to the Websites due to the heavy traffic between Agent and Website during the scan.
 
 CI Integration : 
 
