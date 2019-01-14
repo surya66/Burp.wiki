@@ -62,4 +62,6 @@ Product Updates:
    Disable automatic update, update at specific times to minimize down time.
     
 
+Email Settings : 
 
+New users get notified to create accounts. Need email from which email to send notifications
