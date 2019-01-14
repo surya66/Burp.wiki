@@ -15,7 +15,8 @@ Scan Configurations :
    Create Custom Scan confg. in Burp Pro and load them in Burp Enterprise. These custom scans should be site specific. For example: fast crawl, find critical vul. etc..
 
    Best Practice :  if we are creating scan for the first time : create Crawl scan , verify the coverage and then run actual vul. scan.
- 
+
+Automatic clean up of old scans 
 
 
 Scheduler
