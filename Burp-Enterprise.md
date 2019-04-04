@@ -1,18 +1,23 @@
-Links: 
+# Key features of Burp Suite Enterprise Edition
 
-https://portswigger.net/burp/documentation/enterprise
+* Configure details of your organization's web sites.
+* Schedule scans and view the results.
+* Use a scalable pool of agents to distribute work and grow according to your needs.
+* Give access to your team, protected by role-based access control (RBAC).
+* Integrate with your CI system via the REST API.
 
-Configure details of your organization's web sites.
-Schedule scans and view the results.
-Use a scalable pool of agents to distribute work and grow according to your needs.
-Give access to your team, protected by role-based access control (RBAC).
-Integrate with your CI system via the REST API.
-Ref: 
+# Product Architecture:  
+
+![Burp Ent Architecture](https://portswigger.net/burp/documentation/enterprise/images/enterprise-1.svg)
+
+https://portswigger.net/burp/documentation/enterprise/getting-started/architecture
+
+
 # Scanner:
 
-* Crawler
+* Crawling for content - This involves navigating around the application, following links, submitting forms, and logging in where necessary, to catalog the content of the application and the navigational paths within it.  
+* Auditing for vulnerabilities - This involves analyzing the application's traffic and behavior to identify security vulnerabilities.
 * Able to automatically handle sessions
-* Detect changes in application state
 * Crawl with multiple logins.
 
 # Organizing Scans:
@@ -56,21 +61,20 @@ Define Blackout periods while creating scans
       
 
 
-# CI Integration : 
+# CI Integration :  
 
-    There are out-of-box plugins for **Jenkins **and **TeamCity **or Generic CI driver
+    There are out-of-box plugins for Jenkins and TeamCity or Generic CI driver  
     
-    Break builds based on Severity
-
-    ## JIRA Integration
+    Break builds based on Severity  
+    
+    JIRA Integration
 
 # REST API: 
 
+![](https://portswigger.net/cms/images/16/ce/ca50b8c3529f-article-rest_api_documentation.png)  
+
 https://portswigger.net/blog/burps-new-rest-api
 
-Product Updates: 
-   Disable automatic update, update at specific times to minimize down time.
-    
 
 # Email Settings : 
 
@@ -81,3 +85,10 @@ Ref:
 https://portswigger.net/burp/documentation/enterprise
 
 
+# Cons: 
+
+Currently supports only form based Authentication. Does not support LDAP or SSO.  
+
+Agent Affinity: Cannot assign Agent to a scan.
+
+Poor AJAX Crawler
