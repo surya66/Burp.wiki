@@ -57,10 +57,6 @@ The agent that performed the scan.
 Define Blackout periods while creating scans
 
 
-# Agents
-      
-
-
 # CI Integration :  
 
 There are out-of-box plugins for **Jenkins** and **TeamCity** or **Generic CI driver**   
