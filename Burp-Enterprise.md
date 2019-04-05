@@ -15,10 +15,10 @@ https://portswigger.net/burp/documentation/enterprise/getting-started/architectu
 
 # Scanner:
 
-* Crawling for content - This involves navigating around the application, following links, submitting forms, and logging in where necessary, to catalog the content of the application and the navigational paths within it.  
-* Auditing for vulnerabilities - This involves analyzing the application's traffic and behavior to identify security vulnerabilities.
-* Able to automatically handle sessions
-* Crawl with multiple logins.
+* **Crawling for content** - This involves navigating around the application, following links, submitting forms, and logging in where necessary, to catalog the content of the application and the navigational paths within it.  
+* **Auditing for vulnerabilities** - This involves analyzing the application's traffic and behavior to identify security vulnerabilities.
+* **Able to automatically handle sessions**
+* **Crawl with multiple logins**.
 
 # Organizing Scans:
    
