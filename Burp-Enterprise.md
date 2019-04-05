@@ -101,6 +101,8 @@ https://portswigger.net/burp/documentation/enterprise
 * Server installation with 1 agent: **$3999**
 * Each additional agent: **$399**
 
+Pricing is per year.
+
 # Cons: 
 
 Currently supports only form based Authentication. Does not support LDAP or SSO.  
