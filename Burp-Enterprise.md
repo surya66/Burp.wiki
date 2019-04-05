@@ -128,6 +128,6 @@ Currently supports only form based Authentication. Does not support LDAP or SSO.
 
 Agent Affinity: Cannot assign Agent to a scan.
 
-Poor inbuilt AJAX Crawler.  
+Poor in-built AJAX Crawler.  
   crawljax extension can be used to overcome this  
   https://portswigger.net/bappstore/371cebe47d8d4049a92dc03b66e1105f
