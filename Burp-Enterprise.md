@@ -72,7 +72,7 @@ you can configure builds in your CI system to drive **scans per commit** or on a
      
 * Built-in support for JIRA Integration  
 
-**Jenkins Plug-in **
+**Jenkins Plug-in**
 
 ![](https://portswigger.net/cms/images/f1/3e/c9c6e2e944bd-article-jenkins_ci_plugin.png)
 
@@ -98,8 +98,8 @@ Ref:
 https://portswigger.net/burp/documentation/enterprise
 
 # Licensing and pricing
-* Server installation with 1 agent: 999
-* Each additional agent: 99
+* Server installation with 1 agent: **$3999**
+* Each additional agent: **$399**
 
 # Cons: 
 
