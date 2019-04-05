@@ -101,7 +101,8 @@ https://portswigger.net/burp/documentation/enterprise
 * Server installation with 1 agent: **$3999**
 * Each additional agent: **$399**
 
-Pricing is per year.
+Pricing is per year.  
+There are **no restrictions on numbers of users or the number of distinct web sites** that can be scanned.  
 
 # Cons: 
 
