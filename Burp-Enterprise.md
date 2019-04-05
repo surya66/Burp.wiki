@@ -104,6 +104,17 @@ https://portswigger.net/burp/documentation/enterprise
 Pricing is per year.  
 There are **no restrictions on numbers of users or the number of distinct web sites** that can be scanned.  
 
+# Product roadmap  
+
+* Reporting of the delta between repeat scans, to see which issues have appeared or been resolved.
+* Integration with JIRA and other issue tracking software.
+* Ability to mark false positive issues.
+* Agent affinity to specific web sites.
+* Exporting of HTML audit reports.
+* Email notifications.
+* Support for Burp extensions.
+* Automatic clean-up of old scan data.
+
 # Cons: 
 
 Currently supports only form based Authentication. Does not support LDAP or SSO.  
