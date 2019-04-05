@@ -59,11 +59,24 @@ Define Blackout periods while creating scans
 
 # CI Integration :  
 
+you can configure builds in your CI system to drive **scans per commit** or on a **schedule**, and **fail software builds** when certain issues are reported. 
+
+
 * There are out-of-box plugins for **Jenkins** and **TeamCity** or **Generic CI driver**   
  
 * Break builds based on Severity  
      
 * Built-in support for JIRA Integration  
+
+**Jenkins Plug-in **
+
+![](https://portswigger.net/cms/images/f1/3e/c9c6e2e944bd-article-jenkins_ci_plugin.png)
+
+
+**Generic plug-in for any CI tool**  
+
+![](https://portswigger.net/cms/images/f4/7d/ec58e65de93c-article-ci_driver.png)
+
 
 # REST API: 
 
