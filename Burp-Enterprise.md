@@ -115,6 +115,12 @@ There are **no restrictions on numbers of users or the number of distinct web si
 * Support for Burp extensions.
 * Automatic clean-up of old scan data.
 
+# Pros:
+
+Burp's matures scanner  
+
+Rick extension market.  
+
 # Cons: 
 
 Currently supports only form based Authentication. Does not support LDAP or SSO.  
