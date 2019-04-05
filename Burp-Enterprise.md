@@ -59,11 +59,11 @@ Define Blackout periods while creating scans
 
 # CI Integration :  
 
-There are out-of-box plugins for **Jenkins** and **TeamCity** or **Generic CI driver**   
-    
-Break builds based on Severity  
-    
-Built-in support for JIRA Integration  
+* There are out-of-box plugins for **Jenkins** and **TeamCity** or **Generic CI driver**   
+ 
+* Break builds based on Severity  
+     
+* Built-in support for JIRA Integration  
 
 # REST API: 
 
