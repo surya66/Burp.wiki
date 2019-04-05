@@ -97,6 +97,9 @@ Ref:
 
 https://portswigger.net/burp/documentation/enterprise
 
+# Licensing and pricing
+* Server installation with 1 agent: 999
+* Each additional agent: 99
 
 # Cons: 
 
