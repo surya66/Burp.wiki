@@ -117,9 +117,10 @@ There are **no restrictions on numbers of users or the number of distinct web si
 
 # Pros:
 
-Burp's matures scanner  
+Burp's matured vulnerability scanner  
 
-Rick extension market.  
+Rich extension market.   
+   example: retire.js extension to find vulnerabilities in open source JavaScript frameworks. 
 
 # Cons: 
 
