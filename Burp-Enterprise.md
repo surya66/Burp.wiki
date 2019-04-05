@@ -119,7 +119,8 @@ There are **no restrictions on numbers of users or the number of distinct web si
 
 * Burp's matured vulnerability scanner 
 * Rich extension market.   
-   Example: retire.js extension to find vulnerabilities in open source JavaScript frameworks. 
+   Example: retire.js extension to find vulnerabilities in open source JavaScript frameworks.  
+ref:https://portswigger.net/bappstore
 
 # Cons: 
 
@@ -127,4 +128,6 @@ Currently supports only form based Authentication. Does not support LDAP or SSO.
 
 Agent Affinity: Cannot assign Agent to a scan.
 
-Poor AJAX Crawler
+Poor inbuilt AJAX Crawler.  
+  crawljax extension can be used to overcome this  
+  https://portswigger.net/bappstore/371cebe47d8d4049a92dc03b66e1105f
