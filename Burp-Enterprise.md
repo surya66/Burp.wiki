@@ -1,10 +1,10 @@
 # Key features of Burp Suite Enterprise Edition
 
-* Configure details of your organization's web sites.
-* Schedule scans and view the results.
-* Use a scalable pool of agents to distribute work and grow according to your needs.
-* Give access to your team, protected by role-based access control (RBAC).
-* Integrate with your CI system via the REST API.
+* Server installation with a scalable architecture, and a distributed **agent pool** able to scan indefinitely many web sites in parallel.  
+* Ability to configure details of all your organization's web sites, reflecting your organization's structure.  
+* Perform vulnerability scans on demand or on a schedule, on a one-off basis or regularly recurring.  
+* Multi-user access with role-based access control.  
+* CI/CD integration able to work with any CI system.  
 
 # Product Architecture:  
 
