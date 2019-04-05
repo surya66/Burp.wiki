@@ -25,7 +25,7 @@ https://portswigger.net/burp/documentation/enterprise/getting-started/architectu
    Organization structure : create folders as organization names  
    Ask your organization about the structure of org Apps. and how they are identified.  
 
-
+![](https://portswigger.net/cms/images/e8/25/d25b6e832900-article-site_restrictions.png)
 
 # Role Based Access Controls (RBAC) 
    
@@ -33,7 +33,11 @@ https://portswigger.net/burp/documentation/enterprise/getting-started/architectu
    Make sure one team cannot see scans belong to other team. Use Burp Groups.  
    Control user Access with Roles. Create Admin role, Scan + Results roles etc..  
 
- 
+ ![](https://portswigger.net/cms/images/96/85/6f2a67b76a7c-article-users.png)
+
+![](https://portswigger.net/cms/images/2c/42/8f5e06fcb2af-article-groups.png)
+
+
 # Scans:
 
 
